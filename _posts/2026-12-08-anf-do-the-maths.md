@@ -3,7 +3,7 @@ layout*: post
 date: 2026-12-08 10:00
 title: Do the Maths - 5–10% QoS vs. the Average Cost of a Breach
 subtitle: No licence, no add-on, just more QoS. The sum isn't hard.
-cover-img: /assets/img/qos-arp-banner-colourful.png
+cover-img: /assets/img/qos-arp-banner-plain.png
 thumbnail-img: /assets/img/qos-arp-thumbnail.png
 share-img: /assets/img/anf.png
 tags: [Blog, Azure, Azure NetApp Files, Terraform, Backup, Replication, W365 Cloud PC, Zone Redundant]
@@ -42,7 +42,7 @@ A small but honest point: capacity pools grow in 1 TiB increments. If this volum
 
 ## The cost
 
-Standard capacity lists at $0.000202 per GiB per hour in UK South. Converted to sterling at roughly 0.75, that comes out at:
+Standard capacity lists at $0.000202 per GiB per hour in UK South. Converted to sterling (GBP) at roughly 0.75, that comes out at:
 
 | | Capacity | Per month | Per year |
 |---|---|---|---|
