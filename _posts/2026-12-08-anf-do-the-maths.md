@@ -3,7 +3,7 @@ layout*: post
 date: 2026-12-08 10:00
 title: Do the Maths - 5–10% QoS vs. the Average Cost of a Breach
 subtitle: No licence, no add-on, just more QoS. The sum isn't hard.
-cover-img: /assets/img/qos-arp-banner.png
+cover-img: /assets/img/qos-arp-banner-colourful.png
 thumbnail-img: /assets/img/qos-arp-thumbnail.png
 share-img: /assets/img/anf.png
 tags: [Blog, Azure, Azure NetApp Files, Terraform, Backup, Replication, W365 Cloud PC, Zone Redundant]
