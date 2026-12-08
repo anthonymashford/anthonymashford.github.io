@@ -1,8 +1,8 @@
 ---
 layout*: post
 date: 2026-12-08 10:00
-title: Do the Maths - 5–10% QoS vs. the Average Cost of a Breach
-subtitle: No licence, no add-on, just more QoS. The sum isn't hard.
+title: Do the Maths. Adding 5-10% QoS vs. the Average Cost of a Breach
+subtitle: No licence, no add-on, just a little more QoS.
 cover-img: /assets/img/qos-arp-banner-plain.png
 thumbnail-img: /assets/img/qos-arp-thumbnail.png
 share-img: /assets/img/anf.png
