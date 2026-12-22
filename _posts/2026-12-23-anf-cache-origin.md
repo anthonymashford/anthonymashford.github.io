@@ -10,6 +10,18 @@ tags: [Blog, Azure, Azure NetApp Files, Terraform, Backup, Replication, W365 Clo
 author: Anthony Mashford
 ---
 
+## Festive Tech Calendar 2026
+
+This blog has been written in support of the Festive Tech Calendar 2026. Team are raising money for the [Beatson Cancer Charity](https://www.beatsoncancercharity.org/)
+
+We believe its important to support charities who do great work. This year we hope to rasie £1000 for this awesome charity!
+
+If you would like to donate please visit our [Just Giving Page](https://www.justgiving.com/page/festive-tech-calendar-2026)
+
+---
+
+## Introduction
+
 *Your data moved to Azure. Half your users didn't.*
 
 Plenty of cloud migrations end with an awkward meeting. The applications are in Azure, the data is in Azure, the project team has had its celebratory cake, and then somebody at the factory opens a 40 GB file over the WAN. They go and make a tea. They drink the tea. The progress bar has not been moved by any of this.
