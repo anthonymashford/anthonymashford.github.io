@@ -3,7 +3,7 @@ layout*: post
 date: 2026-12-22 17:00
 title: Azure NetApp Files Is Now the Origin
 subtitle: FlexCache Goes the Other Way
-cover-img: /assets/img/qos-arp-banner-plain.png
+cover-img: /assets/img/festive-tech-calendar-2026-banner.png
 thumbnail-img: /assets/img/qos-arp-thumbnail.png
 share-img: /assets/img/anf.png
 tags: [Blog, Azure, Azure NetApp Files, Terraform, Backup, Replication, W365 Cloud PC, Zone Redundant]
