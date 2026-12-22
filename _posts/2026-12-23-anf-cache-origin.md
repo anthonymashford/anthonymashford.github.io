@@ -12,7 +12,7 @@ author: Anthony Mashford
 
 ## Festive Tech Calendar 2026
 
-This blog has been written in support of the Festive Tech Calendar 2026. Team are raising money for the [Beatson Cancer Charity](https://www.beatsoncancercharity.org/)
+This blog has been written in support of the Festive Tech Calendar 2026. The team are raising money for the [Beatson Cancer Charity](https://www.beatsoncancercharity.org/)
 
 We believe its important to support charities who do great work. This year we hope to rasie £1000 for this awesome charity!
 
